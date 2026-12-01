@@ -1,0 +1,20 @@
+# Device backups, dumps, and generated firmware images (NEVER commit these)
+backups/
+*.img
+*.bin
+*.apk
+*.zip
+
+# Device-specific keys and logs
+adbkey
+adbkey.pub
+*unlock-key*
+*unlock_key*
+*.log
+
+# Python / build artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
